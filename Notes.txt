@@ -1,0 +1,56 @@
+# Burpsuit For RPI5
+https://github.com/jamieduk/BurpSuite-RPI-Ubuntu-2025
+jnetai.com
+jnet.forumotion.com
+
+Auto Setup
+
+sudo chmod +x *.sh
+./setup.sh
+
+Running
+
+./start.sh
+
+
+
+# Setup Manually Commands
+
+sudo apt update -y
+sudo apt install -y openjdk-21-jdk
+java -version
+
+wget https://portswigger-cdn.net/burp/releases/download?product=community&version=2025.1&type=Jar -O burpsuite.jar
+
+java -jar burpsuite.jar
+
+
+Step 4 (Optional): Create a Desktop Launcher
+
+To make it easy to launch from your menu:
+
+gedit ~/.local/share/applications/burpsuite.desktop
+
+
+Paste:
+
+[Desktop Entry]
+Name=Burp Suite Community
+Exec=java -jar /home/jay/burpsuite.jar
+Icon=burpsuite
+Type=Application
+Categories=Development;Security;
+
+
+Save, then:
+
+chmod +x ~/.local/share/applications/burpsuite.desktop
+
+🔹 Step 5 (Optional): Increase Memory for Burp
+
+Raspberry Pi 5 can handle more RAM. Run with:
+
+java -Xmx4g -jar burpsuite.jar
+
+https://youtu.be/YO8TXcNpXX0?si=nah16KHSlZqy1TR8
+
