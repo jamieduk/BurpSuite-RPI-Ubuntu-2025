@@ -59,6 +59,20 @@ Proxy Settings for use with Foxy Proxy & Burpsuite
 127.0.0.1
 8080
 
+Adding Certificate to Browser for BS https interception via portswigger
+
+https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate
+
+Allow HTTPS interception
+
+Install the Burp CA certificate in Brave, otherwise HTTPS pages fail.
+
+In Burp, go to http://burp/cert
+ (while proxy is on) → Download certificate.
+
+In Brave: Settings → Privacy and Security → Security → Manage certificates → Authorities → Import the Burp certificate and check Trust for identifying websites.
+
 
 
  
+
