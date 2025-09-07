@@ -36,7 +36,7 @@ Paste:
 
 [Desktop Entry]
 Name=Burp Suite Community
-Exec=java -jar /home/jay/burpsuite.jar
+Exec=java -jar /home/$USER/burpsuite.jar
 Icon=burpsuite
 Type=Application
 Categories=Development;Security;
@@ -53,4 +53,12 @@ Raspberry Pi 5 can handle more RAM. Run with:
 java -Xmx4g -jar burpsuite.jar
 
 https://youtu.be/YO8TXcNpXX0?si=nah16KHSlZqy1TR8
+https://chromewebstore.google.com/detail/foxyproxy/gcknhkkoolaabfmlnjonogaaifnjlfnp?hl=en
 
+Proxy Settings for use with Foxy Proxy & Burpsuite
+127.0.0.1
+8080
+
+
+
+ 
